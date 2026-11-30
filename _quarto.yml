@@ -44,7 +44,7 @@ book:
   # globbing would be cool. Wait for https://github.com/quarto-dev/quarto-cli/issues/1917 to be resolved 
   chapters:
     - index.qmd
-    - part: PrePro.qmd
+    - part: "PrePro"
       chapters:
       - prepro/Prepro1_Vorbereitung.qmd
       - --
@@ -60,7 +60,7 @@ book:
       - prepro/Prepro4_Tutor.qmd
       - prepro/Prepro4_Debugging.qmd
       - prepro/Prepro4_Vibecoding.qmd
-    - part: InfoVis.qmd
+    - part: "InfoVis"
       chapters:
       - infovis/Infovis1_Vorbereitung.qmd
       - --
@@ -91,7 +91,7 @@ book:
       - statistik/Statistik7_Uebung.qmd
       - statistik/Statistik8_Demo.qmd
       - statistik/Statistik8_Uebung.qmd
-    - part: RaumAn.qmd
+    - part: "RaumAn"
       chapters:
       - rauman/Rauman0_Vorbereitung.qmd
       - --
@@ -132,4 +132,5 @@ book:
       - fallstudie_n/6_Guete_und_Diagnostics.qmd
       #- --
       #- fallstudie_n/7_Modelle_mit_Nutzungsintensitaet.qmd
-    - "References.qmd"
+    - ki_literaturarbeit/KI_fuer_Literaturarbeit.qmd
+    - References.qmd

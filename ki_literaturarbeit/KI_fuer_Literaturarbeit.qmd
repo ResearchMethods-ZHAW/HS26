@@ -1,0 +1,88 @@
+---
+title: "KI für Literaturarbeit"
+subtitle: "Consensus, ResearchRabbit, Zotero, Gemini Notebook"
+lang: de-CH
+format:
+  html:
+    toc: false
+    embed-resources: true
+---
+
+Literaturarbeit besteht aus vielen Teilschritten: passende Paper finden, die Suche erweitern, die Inhalte verstehen etc. Für jeden Schritt gibt es verschiedene Wege.
+
+In dieser Übung lernt ihr drei KI-Tools für die Literaturrecherche kennen. Dabei schaut ihr, was die Tools für euch leisten können und wie ihr sie in euren persönlichen Arbeitsablauf integrieren könnt.
+
+KI-Recherchetools lassen sich drei Schritten zuordnen:
+
+- **Initialrecherche:** einen Überblick über den aktuellen Forschungsstand (Consensus)
+- **Exploratives Mapping:** die gefundenen Paper in ihrem Zusammenhang verorten, etwa über gemeinsame Referenzen und Zitationen (ResearchRabbit)
+- **Synthese:** die Literatur auswerten und auswählen, was zur Forschungsfrage beiträgt (Gemini Notebook)
+
+**Zotero** verbindet die drei Schritte. So liegt eure Literatur lokal bei euch.
+
+Die Übung ist eine **Gruppenarbeit zu viert**.
+
+::: callout-important
+## Wichtig
+
+Vorgängig habt ihr einen Account bei ResearchRabbit und bei Google (für Gemini Notebook) erstellt. Zudem habt ihr euch eine Forschungsfrage überlegt.
+
+Haltet **Zotero** bereit. Es muss auf dem Gerät installiert und eingerichtet sein, ein Zotero-Account ist nicht nötig. Ihr braucht es in Aufgabe 2 für die Volltextsuche und in Aufgabe 3 für den Export der PDFs.
+:::
+
+## Übung
+
+### Aufgabe 1: Initialrecherche mit Consensus
+
+1.  Wählt in der Gruppe eine der Forschungsfragen aus, die ihr vorbereitet habt.
+2.  Öffnet [consensus.app](https://consensus.app) und meldet euch mit eurer ZHAW-E-Mail-Adresse an. Darüber habt ihr Zugang zu Consensus Premium, lizenziert bis Ende 2026.
+3.  Gebt eure Frage ins Suchfeld ein und wählt **Pro**. Das ist der Mittelweg. Quick ist oberflächlicher, Deep dauert zu lange.
+4.  Startet die Suche.
+5.  Lest die Zusammenfassung oben. Bei Ja-Nein-Fragen zeigt das **Consensus-Meter**, wie viele Studien welche Position stützen.
+6.  Wählt **3 Paper** aus. Ladet von jedem Paper die BibTeX-Datei herunter («Cite»). Die PDFs müsst ihr hier nicht herunterladen.
+
+::: callout-note
+## Hinweis
+
+Eine BibTeX-Datei ist eine einfache Textdatei mit den Angaben der Paper (Autor, Titel, Jahr, DOI). Damit könnt ihr sie in andere Tools übernehmen.
+:::
+
+::: {.callout-tip collapse="true"}
+## Optional: Frage zum Prüfen
+
+Stimmt die Zusammenfassung mit den Abstracts eurer drei Paper überein?
+:::
+
+### Aufgabe 2: Exploratives Mapping mit ResearchRabbit
+
+1.  Öffnet [app.researchrabbit.ai](https://app.researchrabbit.ai) und meldet euch an.
+2.  Legt unter **Library** einen Ordner «Übung» an.
+3.  Importiert die **BibTeX-Dateien** aus Consensus in diesen Ordner (Button **+**). Alternativ fügt ihr die Paper über die **DOI** hinzu.
+4.  Wählt nun **Search from Collection**, um die Recherche zu starten.
+5.  Schaut euch die Liste links an und recherchiert nach ergänzender Literatur. Speichert 2 bis 3 passende Paper über **Save to** \> **Collection** in euren Ordner «Übung».
+6.  Öffnet erneut eure Library, exportiert alle Paper als BibTeX und importiert die Datei in **Zotero** (**Datei** \> **Importieren**).
+7.  Startet in Zotero die Volltextsuche: alle Paper markieren, Rechtsklick, **Volltext finden**. Ausserhalb des ZHAW-Netzes aktiviert ihr vorher das VPN. Findet Zotero ein PDF nicht, lasst das Paper weg.
+
+::: callout-note
+## Hinweis
+
+Neu bietet Consensus ähnliche Funktionen mit dem **Citation Graph** für bis zu 5 Paper.
+:::
+
+### Aufgabe 3: Synthese mit Gemini Notebook
+
+1.  Exportiert die PDFs aus Zotero: Paper markieren, dann **Datei** \> **PDFs exportieren**.
+2.  Öffnet [notebooklm.google](https://notebooklm.google/) (Google-Konto nötig) und klickt auf **Neues Notebook erstellen**.
+3.  Zieht die PDFs direkt ins Notebook. Das Verarbeiten dauert einige Minuten. Wartet, bis der Ladeindikator links verschwindet.
+4.  Öffnet rechts das **Studio**, dann **Bericht** \> **Dokument** und wählt eine Form, die zu eurer Forschungsfrage passt. Auch ein eigener Prompt ist möglich.
+5.  Wenn Zeit da ist, experimentiert mit den anderen Funktionen von **Studio**, wie den Podcasts.
+
+::: {.callout-tip collapse="true"}
+## Optional: Frage zum Prüfen
+
+Nehmt eine Aussage aus dem Bericht, klickt auf den Quellenverweis und schaut nach: Steht das so im PDF? Gemini Notebook kann nicht unterscheiden, ob eine Aussage aus dem Paper selbst stammt oder aus einer Quelle, die das Paper zitiert ([Kapitel 9.2.2](https://moodle.zhaw.ch/pluginfile.php/2720962/mod_resource/content/4/Praxisleitfaden_GenAI_Sept.26.pdf#page=17)).
+:::
+
+### Aufgabe 4: Mehrwert für euch
+
+Wo seht ihr für euch einen Mehrwert bei der KI-gestützten Literaturrecherche? Tauscht euch in der Gruppe kurz aus.
