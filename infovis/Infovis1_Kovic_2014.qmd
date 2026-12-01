@@ -17,7 +17,7 @@ Der nachfolgende Artikel von Marco Kovic wurde auf dem Datenblog des Tagesanzeig
 
 ![](blogpost-images/img_header.png)
 
-# Je weniger Ausländer, desto mehr Ja-Stimmen? Wirklich?
+# Je weniger Ausländer, desto mehr Ja-Stimmen? Wirklich? {#sec-kovic2014}
 
 
 :::{.callout-note appearance="minimal"}
